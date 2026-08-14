@@ -1,0 +1,13 @@
+# Nix build result symlinks
+result
+result-*
+
+# Editor and operating-system files
+.DS_Store
+*.swp
+*~
+
+# Never commit ad-hoc secret files
+.env
+.env.*
+secrets.local.*
